@@ -1,0 +1,11 @@
+*** Variables ***
+${City}  xpath=//input[@placeholder="Enter City, Locality, Project"]
+${city_dropdown}  xpath=//div[text()="jaipur"]
+${city_name}  xpath=//div[@class="mb-search__tag"]/div[text()="Jaipur"]
+${Flat}  xpath=//div[@class="mb-search__title"]/span[text()="Flat"]
+${2Bhk}  xpath=//input[@id="bhkFlatHouse_1"]
+${Budget}  xpath=//div[@class="mb-search__title"]/span[text()="Budget"]
+${min_budget}  xpath=//div[@id="minBudjet"]/div[text()="₹5 Lac"]
+${max_budget_btn}  xpath=//input[@id="budgetMax"]
+${max_budget}  xpath=//div[@id="maxBudjet"]/div[text()="₹50 Lac"]
+${Search}  xpath=//div[@class="mb-search__btn"]
